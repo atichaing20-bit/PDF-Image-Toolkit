@@ -1,0 +1,6 @@
+import{c as n,q as i,j as e}from"./index-BoB_3POM.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const o=n("ArrowUpRight",[["path",{d:"M7 7h10v10",key:"1tivn9"}],["path",{d:"M7 17 17 7",key:"1vkiza"}]]);function d({tool:t,badge:a}){const r=i(c=>c.navigate),s=t.icon;return e.jsxs("button",{onClick:()=>r(t.id),className:"group relative flex flex-col items-start rounded-xl border border-line bg-card p-4 text-left transition hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-[0_10px_30px_-12px_rgb(var(--c-accent)/0.45)]",children:[e.jsx("div",{className:"mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent ring-1 ring-accent/20",children:e.jsx(s,{className:"h-5 w-5"})}),e.jsxs("div",{className:"flex w-full items-center gap-2",children:[e.jsx("span",{className:"font-medium",children:t.title}),a&&e.jsx("span",{className:"rounded-full bg-accent/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-accent",children:a}),e.jsx(o,{className:"ml-auto h-4 w-4 text-muted opacity-0 transition group-hover:opacity-100"})]}),e.jsx("p",{className:"mt-1 text-xs leading-relaxed text-muted",children:t.description})]})}export{d as T};

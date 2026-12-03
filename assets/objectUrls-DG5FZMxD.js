@@ -1,0 +1,1 @@
+const t=new Set;function c(e){const n=URL.createObjectURL(e);return t.add(n),n}function o(e){e&&(t.has(e)&&t.delete(e),URL.revokeObjectURL(e))}function r(){const e=t.size;return t.forEach(n=>URL.revokeObjectURL(n)),t.clear(),e}function i(){return t.size}typeof window<"u"&&window.addEventListener("pagehide",()=>r());export{r as a,c,i as l,o as r};
